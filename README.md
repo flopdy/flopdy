@@ -1,7 +1,7 @@
 # helo
 im flopdy
 
-i write with low level languages
+i mostly write using low level languages
 
 im happy to help ppl but i cant promise i will b able
 
