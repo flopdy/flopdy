@@ -1,16 +1,13 @@
-## Hi there 👋
+# helo
+im flopdy
 
-<!--
-**flopdy/flopdy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+i write with low level languages
 
-Here are some ideas to get you started:
+im happy to help ppl but i cant promise i will b able
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+i use linux mint (ubuntu)
+
+## stuffs
+right now im working on uh
+* efi c mini os
+* gameboy assembly
